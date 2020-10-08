@@ -14,7 +14,7 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/RajeshPandey057](https://github.com/RajeshPandey057)
 
-- 📫 How to reach me **hello@rajeshpandey.dev**
+- 📫 Reach me at **hello@rajeshpandey.dev**
 
 - ⚡ **Wakanda Forever**
 <br/>
