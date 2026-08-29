@@ -1,65 +1,73 @@
-# Hi there! I'm Rajesh Pandey
+# Rajesh Pandey
 
-**Solutions Architect** • **System Design Engineer** • **Tech Enthusiast** • **Aspiring Entrepreneur**  
-**Co-Founder at [6Digit](https://6digit.in/)** | **Experimenting with LLM and GenAI**
+Lead Technical Engineer building healthcare platforms, real-time data systems, and AI-native developer tools.
 
-I’m passionate about building end-to-end solutions – from designing **cloud architectures** and robust **backends** to crafting intuitive **front-end** experiences. When not coding, you might find me exploring the latest DevOps practices or sharing insights on emerging tech.  
+I work across product architecture, backend systems, cloud infrastructure, mobile/web experiences, and the operational details that make production software boring in the best way. My recent work is centered on healthcare: patient platforms, provider workflows, subscription and billing migrations, event-driven data pipelines, notifications, telehealth, and multi-tenant product infrastructure.
 
-<br/>
+My current chapter is Allia Health Group. Before that, I was Lead Software Engineer and Architect at HelloWellness after HelloWellness acquired Medsi, a telehealth product I co-founded and led. Outside work, I contribute to Polygram with friends as a hobby project: an AI-assisted design and coding workspace that connects chat, canvas, project context, agents, and generated web applications.
 
-## 🚀 About Me
-- **Experience**: 3.5+ years designing scalable infrastructure and leading cross-functional teams  
-- **Focus Areas**: Cloud (Google, AWS, Oracle, Azure), DevOps, Microservices, Full-stack Web, AI/ML, and more  
-- **Current Role**: Spearheading telehealth solutions at Medsi, reaching 250k+ app downloads and 5k+ consultations worldwide  
-- **Dev Philosophy**: Eager to create **production-grade** code that’s **clean**, **scalable**, and **user-centric**  
-- **Soft Skills**: Leadership, Agile, Scrum, TDD, and effective communication
+## What I Am Working On
 
-<br/>
+- Leading technical work at Allia Health Group across patient platform, provider tools, Brello mobile/backend systems, and real-time data hub services.
+- Building Google Cloud Functions, Pub/Sub pipelines, Elasticsearch-backed master-object processing, webhook receivers, and migration tooling for healthcare data flows.
+- Improving subscription, billing, reminders, push notifications, authentication, CI/CD, observability, and release workflows across production products.
+- Contributing to Polygram: a VS Code extension and backend for AI chat, visual canvas workflows, project synchronization, skill creation, and design-to-code generation.
 
-## 🔧 Tech Stack & Expertise
-**Cloud**: Google Cloud, AWS, Oracle, Azure  
-**Backend**: Node.js, Spring Boot, Go  
-**DevOps**: Docker, Jenkins, CI/CD, Kubernetes  
-**Frontend**: React, Next.js, Svelte, Angular  
-**Analytics**: Google/Meta Pixels, Mixpanel, GSC  
-**Data \& AI**: Machine Learning, Python, PyTorch, TensorFlow  
-**Database**: MySQL, PostgreSQL, MongoDB, Redis  
-**Other**: Microservices, Webhooks, Serverless, Kafka, RabbitMQ
+## Strengths
 
-<br/>
+- System design for event-driven, cloud-native, multi-tenant platforms
+- Backend engineering with Node.js, TypeScript, Spring Boot, serverless functions, REST APIs, webhooks, and queues
+- Healthcare product engineering: patient/provider workflows, subscriptions, reminders, telehealth, notifications, migrations, and operational tooling
+- Frontend and mobile delivery with React, Next.js, Svelte/SvelteKit, Angular, React Native, and Expo
+- Cloud and DevOps across GCP, AWS, CI/CD, Docker, Jenkins, GitHub Actions, Secret Manager, Pub/Sub, Cloud Run, and Cloud Functions
+- AI product engineering with agent orchestration, model routing, context management, prompt systems, and generated application workflows
 
-## 🏆 Highlights & Achievements
-- **Cloud Certified**: GCP Business Professional, GCP Associate Cloud Engineer, AWS Cloud Practitioner, Oracle Cloud Architect  
-- **Recognitions**: Lean Six Sigma Yellow Belt, NCC ‘C’ & ‘B’ Certified (Sergeant Rank), National Hackathon finalist  
-- **Leadership**: Former Sergeant at NCC, TPC (Training \& Placement Coordinator) at BVM, Head Member in collegiate clubs  
-- **Education**: B.Tech in Computer Science from [Birla Vishvakarma Mahavidhyalaya](https://bvmengineering.ac.in/)  
+## Recent Engineering Themes
 
-<br/>
+- Real-time data hub architecture for external healthcare event producers and downstream consumers
+- WooCommerce, Stripe, Patient Platform, TelegraMD, MD Integrations, LifeFile, EasyPost, Intercom, and provider chat event processing
+- Brello subscription and patient experience improvements, including caching, auth support, medication schedules, push notifications, app release updates, and backend reliability
+- Provider-facing telehealth features including appointments, chat, video call behavior, lab results, medication flows, and documentation
+- Polygram agent workflows including task memory, context chips, file attachments, model/provider routing, skill generation, Mermaid rendering, workspace management, and design/job processing
 
-## 💡 Some Projects
-- **Image Converter**: A Chrome extension to instantly convert images across various formats –  
-  [View here](https://imageconverter.store/)
-- **Signals**: A community/trading app to receive signals from experts, integrated with live markets (crypto + Indian stocks)
-- **One Click IAIT**: One-shot facial recognition with matching nets \+ object detection via Siamese networks & Mask-RCNN
-- **Road Analyser**: ML-powered analysis of roads using dashcam data + sensors to detect potholes and surface anomalies
-- **Power Load Forecast**: Predicted regional electricity loads using historical data for efficient planning \& generator usage
+## Tech I Use Often
 
-<br/>
+**Languages:** TypeScript, JavaScript, Java, Go, Python, SQL  
+**Backend:** Node.js, NestJS-style services, Express, Spring Boot, REST, webhooks, serverless, queues  
+**Frontend:** React, Next.js, Svelte/SvelteKit, Angular, React Native, Expo  
+**Data:** PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch, Firebase, Supabase  
+**Cloud:** Google Cloud, AWS, Oracle Cloud, Azure  
+**DevOps:** Docker, Jenkins, GitHub Actions, CI/CD, Cloud Functions, Cloud Run, Secret Manager, Pub/Sub  
+**AI:** LLM workflows, agent orchestration, prompt systems, model routing, context management, generated UI/code pipelines
 
-## 📫 Reach Me
-- **Portfolio**: [rajeshpandey.dev/](https://rajeshpandey.dev/)
-- **Email**: [hello@rajeshpandey.dev](mailto:hello@rajeshpandey.dev)
-- **LinkedIn**: [in/rajeshpandey057](https://www.linkedin.com/in/rajeshpandey057)
-- **GitHub**: [RajeshPandey057](https://github.com/RajeshPandey057)
-- **Twitter (X)**: [@Rajeshpandey057](https://twitter.com/Rajeshpandey057)
-- **Location**: Surat, IN
+## Selected Projects
 
-<br/>
+- **Allia Health Group Platform Work** - Patient platform, admin tooling, RT data hub functions, provider workflows, Brello mobile/backend, subscription migration, billing handover, notification scheduling, and healthcare integration work.
+- **HelloWellness** - Lead Software Engineer and Architect for telehealth platform work after HelloWellness acquired Medsi, later merged into Allia Health Group.
+- **Polygram** - AI-native design and coding hobby/friends project with chat, canvas, agents, context, workspace/project sync, generated web app flows, and VS Code extension support.
+- **Medsi** - Co-founded and led engineering for a telehealth solution launched across brands and geographies, later acquired by HelloWellness.
+- **Image Converter** - Chrome extension for image format conversion, published with Google verified/featured badges.
+- **Power Load Forecast** - Deep-learning load forecasting project for power-plant planning, created for the Gujarat Industrial Hackathon/Adani use case.
+- **Signals** - Trading community app concept with expert signals and live crypto/Indian market price integrations.
 
-## 📈 GitHub Stats
-![Rajesh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=RajeshPandey057&show_icons=true&theme=default)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=RajeshPandey057&layout=compact&theme=default)
+## Certifications And Background
+
+- B.Tech in Computer Engineering, Birla Vishvakarma Mahavidyalaya
+- Google Cloud Platform Business Professional Accreditation
+- Cloud Engineering with Google Cloud Specialization
+- Security on AWS
+- Anaplan Level 1 Model Building
+- Oracle Cloud background and certification history
+- NCC leadership background, including Group Commander's Certificate for Excellence
+
+## Connect
+
+- Portfolio: [rajeshpandey.dev](https://rajeshpandey.dev/)
+- LinkedIn: [linkedin.com/in/rajeshpandey057](https://www.linkedin.com/in/rajeshpandey057)
+- Email: [hello@rajeshpandey.dev](mailto:hello@rajeshpandey.dev)
+- GitHub: [github.com/RajeshPandey057](https://github.com/RajeshPandey057)
+- Location: Surat, Gujarat, India
 
 ---
 
-*“I believe in simple, robust solutions and continuous learning to shape the future of tech.”*  
+I like building systems that can survive real users, real data, real deadlines, and real production mornings.
